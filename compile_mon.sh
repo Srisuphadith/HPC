@@ -1,0 +1,1 @@
+mpic++ monteCarloPiMPI.cpp -O3 -o monmpi

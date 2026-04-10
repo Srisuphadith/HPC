@@ -1,0 +1,2 @@
+#scp 66070501052@cpe.kmutt.ac.th@portal.slurm.cpe.kmutt.ac.th:~/MPI/monteCarlo/csv/mon_fixed_np_10000000.csv ./
+scp 66070501052@cpe.kmutt.ac.th@portal.slurm.cpe.kmutt.ac.th:~/MPI/monteCarlo/result/r3592.out ./
